@@ -58,3 +58,7 @@ These are community observations, not controlled experiments. The temporal assoc
 ## Local system correlation — 2026-12-13
 
 Reporter-supplied PowerShell output confirms KB5143579 is installed as a Security Update, InstalledOn 2026-12-12, and Windows 11 version 26H2, build 26300.10251 (CurrentBuild 26300, UBR 10251). Together with the previously documented Outlook version 2611 build 20625.20206, these values match the affected system reported by u/Wrong_Property639. The displayed midnight value does not establish the actual installation time. Exact event-log timing and the other user's current KB status remain pending. This strengthens the rationale to investigate the update but does not establish causation. No update removal has been performed in this check.
+
+
+### Exact update installation event — 2026-12-13
+Reporter-supplied Windows System event log output: Microsoft-Windows-WindowsUpdateClient, event ID 19, TimeCreated 2026-12-12 07:15:09 (local system time), successful installation of 2026-12 Security Update KB5143579 (26300.10251). The exact first local authentication failure time remains unknown; causality is not established.
