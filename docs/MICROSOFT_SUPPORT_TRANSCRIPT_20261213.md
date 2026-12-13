@@ -1,28 +1,34 @@
 # Microsoft Support transcript — 2026-12-13
 
-Public text transcription of the customer-exported HTML. Internal identifiers and agent name omitted for privacy; message text retained apart from name redactions. All timestamps UTC+01:00 (Swiss local time). English originals included where provided. The original HTML is retained privately. This export does not establish the root cause or completeness of server-side logs.
+All 25 exported entries, in chronological order (CET). Gaurav is the display name in the export. Original English text is included where available. Internal identifiers are omitted from this reading copy. System events are explicitly shown. No claim is made that the export contains all server-side events.
 
 ## 13:14:31 — System
 
 Ein Agent kümmert sich gleich um Sie.
 
+System tags: `system,agentassignmentready,displaytocustomer`
+
 ## 13:14:33 — System
 
 Durchschnittliche Wartezeit: 4 Minuten
 
+System tags: `system,averagewaittime,customeraveragewaittimeinminutes,displaytocustomer`
+
 ## 13:14:47 — System
 
-[agent] ist zur Unterhaltung hinzugestoßen.
+Gaurav ist zur Unterhaltung hinzugestoßen.
 
-## 13:14:53 — Microsoft support
+System tags: `system,agentaccepted,displaytocustomer`
 
-Vielen Dank, dass Sie den Microsoft Support kontaktiert haben. Ich bin [agent]. Wie kann ich Ihnen heute behilflich sein? 
+## 13:14:53 — Gaurav
+
+Vielen Dank, dass Sie den Microsoft Support kontaktiert haben. Ich bin Gaurav. Wie kann ich Ihnen heute behilflich sein? 
 
 Bitte bleiben Sie in diesem Chat aktiv und antworten Sie innerhalb von 2-3 Minuten, um eine Trennung zu vermeiden.
 
 **Original English:**
 
-Thank you for contacting Microsoft Support. I'm [agent]. How may I assist you today?
+Thank you for contacting Microsoft Support. I'm Gaurav. How may I assist you today?
 
 Please stay active on this chat and respond within 2-3 minutes to avoid disconnection.
 
@@ -32,7 +38,7 @@ hallo  eine sekunde bitte
 
 ## 13:15:57 — Customer
 
-Guten Tag [agent]
+Guten Tag Gaurav
 
 Seit dem 12.12.2026 können zwei zuvor einwandfrei funktionierende Yahoo-Mail-Konten nicht mehr in Outlook Classic (Microsoft 365, Version 2611, Windows 11) eingebunden werden.
 
@@ -61,7 +67,7 @@ Ich bitte um eine weiterführende technische Untersuchung, gegebenenfalls eine E
 
 Vielen Dank.
 
-## 13:19:26 — Microsoft support
+## 13:19:26 — Gaurav
 
 Danke, dass Sie uns das Problem gemeldet haben. Wir werden es sofort angehen.
 
@@ -69,7 +75,7 @@ Danke, dass Sie uns das Problem gemeldet haben. Wir werden es sofort angehen.
 
 Thank you for reporting the problem to us. We will address it immediately.
 
-## 13:20:02 — Microsoft support
+## 13:20:02 — Gaurav
 
 Wäre es in Ordnung, wenn ich mich vorübergehend über Microsofts Fernhilfe-Tool mit deinem Computer verbinde, um das Problem zu untersuchen? 
 
@@ -120,7 +126,7 @@ Ich verfüge über langjährige Berufserfahrung im IT System Engineering und kan
 
 Bitte teilen Sie mir mit, welche weiterführenden Diagnosemöglichkeiten, Logging-Funktionen oder OAuth2-Tracing-Verfahren für Outlook Classic zur Verfügung stehen.
 
-## 13:25:07 — Microsoft support
+## 13:25:07 — Gaurav
 
 Nun, wir brauchen das App-Passwort zur Synchronisierung, bitte überprüfen Sie die Yahoo-Website inkognito und prüfen, ob Sie die Option haben, ein App-Passwort zu erstellen.
 
@@ -138,7 +144,7 @@ Das eigentliche Problem besteht darin, dass die Autorisierung bei Yahoo erfolgre
 
 Bitte eskalieren Sie den Fall an einen Techniker mit entsprechenden Kenntnissen der OAuth2-Implementierung in Outlook Classic.
 
-## 13:27:28 — Microsoft support
+## 13:27:28 — Gaurav
 
 Da das erforderliche App-Passwort nicht generiert werden kann, müssen Sie das Support-Team Ihres E-Mail-Dienstleisters kontaktieren, um weitere Unterstützung bei der Suche nach dem App-Passwort zu erhalten. Der Authentifizierungsprozess kann ohne die erforderlichen Zugangsdaten nicht abgeschlossen werden.
 
@@ -146,7 +152,7 @@ Da das erforderliche App-Passwort nicht generiert werden kann, müssen Sie das S
 
 Since the required app password cannot be generated, you must contact your email service provider's support team for further assistance to het the app password. The authentication process cannot be completed without the necessary credentials.
 
-## 13:27:41 — Microsoft support
+## 13:27:41 — Gaurav
 
 Darf ich wissen, ob es noch andere Probleme gibt, bei denen ich dir außer diesem helfen kann?
 
@@ -186,7 +192,7 @@ Ich erwarte daher eine qualifizierte technische Untersuchung seitens Microsoft u
 
 Bitte eskalieren Sie den Supportfall entsprechend und teilen Sie mir die Fallnummer mit.
 
-## 13:32:46 — Microsoft support
+## 13:32:46 — Gaurav
 
 Da Yahoo für die Verwaltung seiner Authentifizierungsinfrastruktur, der OAuth2-Autorisierungsdienste und der Kontosicherheitsrichtlinien verantwortlich ist, empfehlen wir, den Yahoo-Support für weitere Untersuchungen zu kontaktieren. 
 
@@ -198,7 +204,7 @@ Since Yahoo is responsible for managing its authentication infrastructure, OAuth
 
 Yahoo Support is best positioned to verify whether any account-specific restrictions or authentication service changes are contributing to this issue.
 
-## 13:33:06 — Microsoft support
+## 13:33:06 — Gaurav
 
 Das App-Passwort ist kein Microsoft-Problem.
 
@@ -206,7 +212,7 @@ Das App-Passwort ist kein Microsoft-Problem.
 
 The app password is not a Microsoft issue.
 
-## 13:33:30 — Microsoft support
+## 13:33:30 — Gaurav
 
 Um die erforderliche Authentifizierung abzuschließen, sind die Zugangsdaten erforderlich.
 
@@ -234,7 +240,7 @@ Ich bitte Sie daher ausdrücklich:
 
 Ich möchte keine weitere Wiederholung derselben Standardantwort erhalten.
 
-## 13:37:30 — Microsoft support
+## 13:37:30 — Gaurav
 
 Entschuldigung, aber von unserer Seite aus lässt sich nichts tun, da Sie das notwendige App-Passwort nicht haben.
 
@@ -260,7 +266,7 @@ Sollten Sie eine Eskalation verweigern, bitte ich Sie, dies ausdrücklich zu bes
 
 Der bisherige Gesprächsverlauf wird für die weitere Beschwerde dokumentiert.
 
-## 13:40:09 — Microsoft support
+## 13:40:09 — Gaurav
 
 Wie gesagt, ohne das Passwort lässt sich nichts tun. 
 Sobald Sie die erforderlichen Details erhalten, kontaktieren Sie uns bitte zurück. 
@@ -272,7 +278,7 @@ As I said without the password there is nothing can be done.
 Once you get the required details, please contact us back.
 Please contact the yahoo support.
 
-## 13:40:09 — Microsoft support
+## 13:40:09 — Gaurav
 
 Vielen Dank, dass Sie während unseres Gesprächs so bescheiden und verständnisvoll waren. Ihre Geduld und Freundlichkeit haben es zu einer Freude gemacht, Ihnen zu helfen.
 
@@ -280,7 +286,7 @@ Vielen Dank, dass Sie während unseres Gesprächs so bescheiden und verständnis
 
 Thank you so much for being so humble and understanding throughout our conversation. Your patience and kindness have made it a pleasure to assist you.
 
-## 13:40:18 — Microsoft support
+## 13:40:18 — Gaurav
 
 Dein Feedback ist uns wichtig. Bitte bleiben Sie in diesem Chatfenster, um uns von Ihrer Erfahrung zu berichten. 
 
@@ -292,7 +298,7 @@ Vielen Dank, dass Sie den Microsoft Support kontaktiert haben.
 
  
 
-Du hast mit [agent] gesprochen. Es war mir eine Freude, dir heute zu helfen. Hab einen schönen Tag, bleib sicher, bleib gesund.
+Du hast mit Gaurav gesprochen. Es war mir eine Freude, dir heute zu helfen. Hab einen schönen Tag, bleib sicher, bleib gesund.
 
 **Original English:**
 
@@ -306,9 +312,11 @@ Thank you for contacting Microsoft Support.
 
  
 
-You were interacting with [agent]. It's been pleasure assisting you today. Have a great day, stay safe stay healthy.
+You were interacting with Gaurav. It's been pleasure assisting you today. Have a great day, stay safe stay healthy.
 
 ## 13:40:20 — System
 
-[agent] hat die Unterhaltung beendet.
+Gaurav hat die Unterhaltung beendet.
+
+System tags: `system,agentendconversation,displaytocustomer`
 
