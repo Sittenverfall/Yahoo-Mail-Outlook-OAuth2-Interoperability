@@ -25,3 +25,10 @@ Yahoo: reporter states Yahoo referred the issue to Microsoft; formal complaint r
 - [Reddit Outlook community](https://www.reddit.com/r/Outlook/)
 
 Record subsequent vendor statements accurately, with dates and sanitized case references where appropriate. Do not publish private support correspondence or identifying account information without review.
+
+
+## Microsoft documentation and scope clarification — 2026-12-13
+
+Microsoft's [official Yahoo IMAP guidance](https://support.microsoft.com/en-us/support/known-issues/how-to-add-a-yahoo-imap-account-to-outlook-desktop-without-an-app-password) (updated August 11, 2023) states: “With OAuth support, no App Password is needed to add the Yahoo account to Outlook Desktop.” This contradicts the unconditional App Password requirement asserted during the support chat. The article describes rollout by update channel; the affected installation's channel and full build remain to be verified. The documentation does not establish the current failure's root cause.
+
+The reporter confirms that their existing Gmail account currently works in Outlook Classic. Reports of Gmail failures elsewhere are not independently reproduced; existing synchronization is not a test of fresh account enrollment.
