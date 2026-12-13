@@ -2,9 +2,9 @@
 
 Independent public incident documentation — not an official Yahoo or Microsoft support repository.
 
-**Status (2026-12-13): OPEN — no verified resolution.**
+**Status (2026-12-13): CLOSED — local recovery verified after KB5143899 and restart.**
 
-Two previously working Yahoo Mail accounts cannot be added to Microsoft Outlook Classic for Microsoft 365, version 2611, on Windows 11. Yahoo lists Microsoft Outlook as an authorized application, but Outlook displays a YahooImap sign-in error. App Password generation is unavailable in both affected accounts.
+Two previously working Yahoo Mail accounts could not be added to Microsoft Outlook Classic for Microsoft 365, version 2611, on Windows 11. Yahoo lists Microsoft Outlook as an authorized application, but Outlook displays a YahooImap sign-in error. App Password generation is unavailable in both affected accounts.
 
 ## Documentation
 - [Incident #1: technical bug report](../../issues/1)
@@ -39,4 +39,8 @@ The reporter's Outlook Office Account screenshot confirms Microsoft 365 Outlook 
 
 A reporter-supplied screenshot of the official @MSFT365Status [announcement](https://x.com/MSFT365Status/status/2131769635259256923) shows an initial report dated December 12, 2026, 16:14 (displayed local time), concerning sign-in errors in Microsoft 365 desktop clients, incident OP1589375. Subsequent posts report remediation, telemetry recovery, confirmation from affected users and eventual resolution. The screenshot does not explicitly identify Yahoo, Gmail, OAuth2 or the underlying cause. The full admin-center incident report has not been obtained. A causal connection to this Yahoo failure remains unverified. The initial public announcement preceded the December 13 support chat; the exported chat contains no reference to this incident.
 
-On December 13 the reporter rechecked Yahoo account security and confirmed that App Password generation remains unavailable. A fresh Outlook enrollment test after the reported Microsoft remediation has not yet been documented. The missing App Password option is not proof that OAuth2 remains broken.
+On December 13 the reporter rechecked Yahoo account security and confirmed that App Password generation remains unavailable. A subsequent controlled test T05 confirmed successful enrollment after KB5143899 and restart. The missing App Password option is not proof that OAuth2 remains broken.
+
+
+## Final resolution
+Both Yahoo accounts now work via OAuth2 without app passwords, including sending, receiving and synchronization after Outlook restart, as confirmed by the reporter. Windows build 26300.10253. Root cause remains unproven; no further investigation planned. [Final issue](../../issues/1).
