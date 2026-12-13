@@ -62,3 +62,7 @@ Reporter-supplied PowerShell output confirms KB5143579 is installed as a Securit
 
 ### Exact update installation event — 2026-12-13
 Reporter-supplied Windows System event log output: Microsoft-Windows-WindowsUpdateClient, event ID 19, TimeCreated 2026-12-12 07:15:09 (local system time), successful installation of 2026-12 Security Update KB5143579 (26300.10251). The exact first local authentication failure time remains unknown; causality is not established.
+
+
+### First observed local failure window — 2026-12-13
+The reporter recalls first observing the YahooImap failure on 2026-12-12 between approximately 16:00 and 17:58 Swiss local time, after the logged KB5143579 installation at 07:15:09. This is a retrospective estimate, not a log-confirmed onset time. The first observation window overlaps the public OP1589375 announcement at 16:14. Neither the actual onset nor a causal relationship is established.
