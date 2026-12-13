@@ -11,6 +11,8 @@ Two previously working Yahoo Mail accounts cannot be added to Microsoft Outlook 
 - [Technical evidence and diagnostic limits](docs/TECHNICAL_EVIDENCE.md)
 - [Incident timeline and vendor contacts](docs/INCIDENT_TIMELINE.md)
 - [Microsoft support transcript (2026-12-13, sanitized)](docs/MICROSOFT_SUPPORT_TRANSCRIPT_20261213.md)
+- [Offline HTML transcript](docs/Microsoft_Support_Transcript_20261213.html)
+- [Transcript provenance](docs/TRANSCRIPT_INTEGRITY.md)
 - [Controlled diagnostic plan](docs/DIAGNOSTIC_PLAN.md)
 
 ## Objective
