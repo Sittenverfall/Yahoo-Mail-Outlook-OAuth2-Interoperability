@@ -33,3 +33,10 @@ The reporter confirms that their existing Gmail account currently works in Outlo
 
 ### Verified installation details — 2026-12-13
 The reporter's Outlook Office Account screenshot confirms Microsoft 365 Outlook Classic version 2611, build 20625.20206, Click-to-Run, Current Channel, automatic updates enabled. The update channel and build are no longer unknown. The screenshot is not published because it contains the customer's subscription email address.
+
+
+## Microsoft service incident OP1589375 and Yahoo retest — 2026-12-13
+
+A reporter-supplied screenshot of the official @MSFT365Status [announcement](https://x.com/MSFT365Status/status/2131769635259256923) shows an initial report dated December 12, 2026, 16:14 (displayed local time), concerning sign-in errors in Microsoft 365 desktop clients, incident OP1589375. Subsequent posts report remediation, telemetry recovery, confirmation from affected users and eventual resolution. The screenshot does not explicitly identify Yahoo, Gmail, OAuth2 or the underlying cause. The full admin-center incident report has not been obtained. A causal connection to this Yahoo failure remains unverified. The initial public announcement preceded the December 13 support chat; the exported chat contains no reference to this incident.
+
+On December 13 the reporter rechecked Yahoo account security and confirmed that App Password generation remains unavailable. A fresh Outlook enrollment test after the reported Microsoft remediation has not yet been documented. The missing App Password option is not proof that OAuth2 remains broken.
