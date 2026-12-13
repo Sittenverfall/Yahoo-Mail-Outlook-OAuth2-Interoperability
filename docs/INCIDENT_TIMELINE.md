@@ -66,3 +66,7 @@ Reporter-supplied Windows System event log output: Microsoft-Windows-WindowsUpda
 
 ### First observed local failure window — 2026-12-13
 The reporter recalls first observing the YahooImap failure on 2026-12-12 between approximately 16:00 and 17:58 Swiss local time, after the logged KB5143579 installation at 07:15:09. This is a retrospective estimate, not a log-confirmed onset time. The first observation window overlaps the public OP1589375 announcement at 16:14. Neither the actual onset nor a causal relationship is established.
+
+
+### Refined troubleshooting chronology — 2026-12-13
+The reporter further recalls beginning AI-assisted troubleshooting on December 12 between approximately 16:00 and 17:00 Swiss local time. The failure had therefore been observed by the start of that troubleshooting. This refines the earlier retrospective observation window; the original AI conversation timestamps have not been inspected. Actual onset and causality remain unknown.
