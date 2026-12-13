@@ -12,10 +12,11 @@
 | 2026-12-12 | Yahoo UserVoice product feedback submitted | Processing notice observed; public visibility pending |
 | 2026-12-12 | Microsoft support assistant exhausted; personal chat outside operating hours | No case number |
 | 2026-12-12 | Public GitHub repository and incident #1 created | Confirmed by GitHub API |
-| 2026-12-13 | Planned Microsoft technical support contact, 10:00 local time | Pending |
+| 2026-12-13 | Microsoft live support, 13:14–13:40 CET; agent ended chat after repeated escalation requests | [Sanitized transcript](MICROSOFT_SUPPORT_TRANSCRIPT_20261213.md) |
+| 2026-12-13 | Negative support feedback and complaint submitted | Reported by customer |
 
 ## Vendor status
-Yahoo: response pending. Microsoft: personal support case pending. No confirmed root cause or fix.
+Yahoo: reporter states Yahoo referred the issue to Microsoft; formal complaint response not verified. Microsoft: live support completed without confirmed escalation or case number. No confirmed root cause or fix.
 
 ## Contact routes
 - [Yahoo Help](https://help.yahoo.com/)
