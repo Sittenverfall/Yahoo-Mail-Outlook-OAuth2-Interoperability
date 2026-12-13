@@ -53,3 +53,8 @@ Two follow-up reports in the reporter's r/Outlook discussion (reviewed via suppl
 - **u/bpsmicro:** Gmail, not Yahoo. Reports authentication issues shortly after installing KB5143579. Uninstalling the update alone did not resolve the problem in that environment. Earlier report describes uninstalling the KB, clearing `%localappdata%/Microsoft/OneAuth` and `%localappdata%/Microsoft/IdentityCache`, rebooting and successfully reauthenticating Gmail. Other users reportedly recovered after uninstall alone. Applicability to Yahoo remains untested by this commenter.
 
 These are community observations, not controlled experiments. The temporal association with KB5143579 warrants investigation, but neither a common root cause nor a causal link to OP1589375 is established. The Turbify login loop is not yet confirmed to be the same YahooImap failure. The original Yahoo case remains unresolved. No recommendation to remove security updates is made.
+
+
+## Local system correlation — 2026-12-13
+
+Reporter-supplied PowerShell output confirms KB5143579 is installed as a Security Update, InstalledOn 2026-12-12, and Windows 11 version 26H2, build 26300.10251 (CurrentBuild 26300, UBR 10251). Together with the previously documented Outlook version 2611 build 20625.20206, these values match the affected system reported by u/Wrong_Property639. The displayed midnight value does not establish the actual installation time. Exact event-log timing and the other user's current KB status remain pending. This strengthens the rationale to investigate the update but does not establish causation. No update removal has been performed in this check.
