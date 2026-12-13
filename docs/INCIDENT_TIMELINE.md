@@ -70,3 +70,8 @@ The reporter recalls first observing the YahooImap failure on 2026-12-12 between
 
 ### Refined troubleshooting chronology — 2026-12-13
 The reporter further recalls beginning AI-assisted troubleshooting on December 12 between approximately 16:00 and 17:00 Swiss local time. The failure had therefore been observed by the start of that troubleshooting. This refines the earlier retrospective observation window; the original AI conversation timestamps have not been inspected. Actual onset and causality remain unknown.
+
+
+## T05 — Successful recovery after KB5143899 — 2026-12-13
+
+Reporter-supplied Windows event ID 19 records KB5135566 (26300.10248) installed 2026-12-09 12:38:36 and KB5143579 (26300.10251) installed 2026-12-12 07:15:09. Windows Update screenshots show KB5143899 offered before installation. The reporter reproduced the same failure before installing KB5143899, closed Outlook, saved work, installed the update, restarted, and confirmed Windows 26H2 CurrentBuild 26300 UBR 10253. Yahoo account enrollment in Outlook Classic and mail synchronization then succeeded. Result: PASS for reported enrollment and synchronization. Account count, outbound mail, persistence after another restart, and unchanged security settings have not yet been explicitly confirmed. The test supports a recovery association with the update/restart, not proof of root cause or a documented OAuth fix. Server-side changes remain possible. No security update removal was required. Keep issue open pending validation.
