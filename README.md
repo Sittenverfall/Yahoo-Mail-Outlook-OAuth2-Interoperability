@@ -2,7 +2,7 @@
 
 Independent public incident documentation — not an official Yahoo or Microsoft support repository.
 
-**Status (2026-12-12): OPEN — no verified resolution.**
+**Status (2026-12-13): OPEN — no verified resolution.**
 
 Two previously working Yahoo Mail accounts cannot be added to Microsoft Outlook Classic for Microsoft 365, version 2611, on Windows 11. Yahoo lists Microsoft Outlook as an authorized application, but Outlook displays a YahooImap sign-in error. App Password generation is unavailable in both affected accounts.
 
@@ -10,6 +10,7 @@ Two previously working Yahoo Mail accounts cannot be added to Microsoft Outlook 
 - [Incident #1: technical bug report](../../issues/1)
 - [Technical evidence and diagnostic limits](docs/TECHNICAL_EVIDENCE.md)
 - [Incident timeline and vendor contacts](docs/INCIDENT_TIMELINE.md)
+- [Microsoft support transcript (2026-12-13, sanitized)](docs/MICROSOFT_SUPPORT_TRANSCRIPT_20261213.md)
 - [Controlled diagnostic plan](docs/DIAGNOSTIC_PLAN.md)
 
 ## Objective
